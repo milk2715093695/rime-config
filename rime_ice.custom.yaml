@@ -1,0 +1,38 @@
+patch:
+  grammar:
+    language: zh-moqi
+    non_collocation_penalty: -4
+  translator/contextual_suggestions: true
+
+  # 本仓库把词库重排到 core/、短语移到 phrases/，需覆盖上游默认路径
+  cn_en/user_dict: en_dicts/core/cn_en
+  custom_phrase/user_dict: phrases/custom
+
+  # engine 列表复制自 rime-ice@927e1cf；升级时对照 upstream.lock 手工合并
+  "engine/processors":
+    - "lua_processor@*select_character"
+    - "lua_processor@*cold_word_drop/processor"       # 快捷键: Ctrl+d删词 Ctrl+x隐藏 Ctrl+j降频
+    - "ascii_composer"
+    - "recognizer"
+    - "key_binder"
+    - "speller"
+    - "punctuator"
+    - "selector"
+    - "navigator"
+    - "express_editor"
+
+  "engine/filters":
+    - "lua_filter@*cold_word_drop/filter"             # 冷词删/隐/降频
+    - "lua_filter@*corrector"
+    - "reverse_lookup_filter@radical_reverse_lookup"
+    - "lua_filter@*autocap_filter"
+    - "lua_filter@*v_filter"                          # v 模式 symbols 优先（全拼独有）
+    - "lua_filter@*pin_cand_filter"
+    - "lua_filter@*long_word_filter"                  # 长词优先（源方案已有，显式保留）
+    - "lua_filter@*reduce_english_filter"
+    - "simplifier@emoji"
+    - "simplifier@traditionalize"
+    - "lua_filter@*search@radical_pinyin"
+    - "lua_filter@*en_spacer"                         # 英文自动空格
+    - "lua_filter@*cn_en_spacer"                      # 中英混输自动加空格
+    - uniquifier

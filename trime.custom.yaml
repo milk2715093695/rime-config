@@ -1,0 +1,12 @@
+# trime.custom.yaml — 字体配置
+# 合并字体来自 milk2715093695/font-merge（OFL），文件放在 rime/fonts/ 下
+
+patch:
+  "style/latin_font": JBWenKaiMonoNFM-Medium.ttf
+  "style/candidate_font":
+    - JBWenKaiMonoNFM-Medium.ttf
+  "style/comment_font":
+    - JBWenKaiMonoNFM-Medium.ttf
+  "style/hanb_font": JBWenKaiMonoNFM-Medium.ttf
+  "style/text_font": JBWenKaiMonoNFM-Medium.ttf
+  "style/preview_font": JBWenKaiMonoNFM-Medium.ttf

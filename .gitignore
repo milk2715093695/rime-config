@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# 词库目录与生成物：由 fetch-dicts.py 写入，个人子目录混放；都不入库
+/cn_dicts/
+/en_dicts/
+/radical_pinyin.dict.yaml
+
+# 私有层
+/phrases/
+/zh-moqi.gram
+/fonts/
+
+# 冷词管理运行时数据（插件写回，含个人词条）
+/lua/cold_word_drop/drop_words.lua
+/lua/cold_word_drop/hide_words.lua
+/lua/cold_word_drop/reduce_freq_words.lua
+
+# 同步缓存
+/.cache/
+__pycache__/
+
+# Rime 编译产物与运行状态
+/build/
+/sync/
+/*.userdb/
+/user.yaml
+/installation.yaml

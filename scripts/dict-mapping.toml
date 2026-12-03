@@ -1,0 +1,69 @@
+# 上游词库映射
+#
+# repo 对应 upstream.lock 的 section。
+# from 是上游仓库内的路径，to 是本地仓库内的目标路径。
+# name 可选：覆盖目标文件里的 name: 字段。
+# newline 可选：文件末尾缺少换行时补一个。
+
+[[map]]
+repo = "rime-ice"
+from = "en_dicts/en.dict.yaml"
+to = "en_dicts/core/en.dict.yaml"
+
+[[map]]
+repo = "rime-ice"
+from = "en_dicts/en_ext.dict.yaml"
+to = "en_dicts/core/en_ext.dict.yaml"
+
+[[map]]
+repo = "rime-ice"
+from = "en_dicts/cn_en.txt"
+to = "en_dicts/core/cn_en.txt"
+
+[[map]]
+repo = "rime-ice"
+from = "en_dicts/cn_en_flypy.txt"
+to = "en_dicts/core/cn_en_flypy.txt"
+
+[[map]]
+repo = "rime-ice"
+from = "radical_pinyin.dict.yaml"
+to = "radical_pinyin.dict.yaml"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/8105.dict.yaml"
+to = "cn_dicts/chars/standard.dict.yaml"
+name = "standard"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/base.dict.yaml"
+to = "cn_dicts/words/core/base.dict.yaml"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/ext.dict.yaml"
+to = "cn_dicts/words/core/ext.dict.yaml"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/tencent.dict.yaml"
+to = "cn_dicts/words/core/tencent.dict.yaml"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/others.dict.yaml"
+to = "cn_dicts/words/core/others.dict.yaml"
+
+[[map]]
+repo = "rime-frost"
+from = "cn_dicts/corrections.dict.yaml"
+to = "cn_dicts/words/core/corrections.dict.yaml"
+newline = true
+
+# 目录映射：保留上游文件名，整体放到 to 下
+[[map_dir]]
+repo = "rime-frost"
+from = "cn_dicts_cell"
+to = "cn_dicts/words/cell"

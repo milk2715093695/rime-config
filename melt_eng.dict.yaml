@@ -1,0 +1,16 @@
+# Rime dictionary
+# encoding: utf-8
+
+---
+name: melt_eng
+version: "2026-07-26"
+import_tables:
+  - en_dicts/core/en_ext      # 扩展英文
+  - en_dicts/core/en          # 英文主词库
+  - en_dicts/custom/brands    # 品牌/产品名
+  - en_dicts/custom/gaming    # 游戏
+  - en_dicts/custom/netslang  # 网络用语
+  - en_dicts/custom/places    # 地名
+  - en_dicts/custom/tech      # 技术术语
+  - en_dicts/custom/schools     # 高校缩写
+...

@@ -1,0 +1,16 @@
+[rime-ice]
+repo = "https://github.com/iDvel/rime-ice"
+branch = "main"
+commit = "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
+synced = "2026-12-03"
+
+[rime-frost]
+repo = "https://github.com/gaboolic/rime-frost"
+branch = "master"
+commit = "4a1ca18a7df756ebac332b69b9c466273900373c"
+synced = "2026-12-03"
+
+[grammar]
+file = "zh-moqi.gram"
+url = "https://github.com/gaboolic/rime-build-grammar/releases/download/1.0.0/rime-moqi-zh.gram"
+sha256 = "35993085e9ce5d9722050bd548b807572edcdd784abf8079152091f8cd9bc731"

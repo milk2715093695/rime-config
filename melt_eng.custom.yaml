@@ -1,0 +1,11 @@
+# Rime custom
+# encoding: utf-8
+#
+# 小鹤双拼适配 melt_eng
+# 整体替换 speller/algebra 为引用 melt_eng.schema.yaml 内的小鹤双拼规则节点
+# （不能 patch "__include" 子节点值：__include 引用节点不可改写，会构建失败）
+# 确保中英文混输时数字按小鹤编码正确派生
+
+patch:
+  speller/algebra:
+    __include: melt_eng.schema.yaml:/algebra_double_pinyin_flypy

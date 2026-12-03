@@ -1,0 +1,107 @@
+# Squirrel settings
+# encoding: utf-8
+#
+# squirrel[.custom].yaml 是鼠须管的前端配置文件，小狼毫是 weasel[.custom].yaml
+# 各平台皮肤配置并不一致。
+#
+# 鼠须管内置皮肤展示： https://github.com/NavisLab/rime-pifu
+# 鼠须管界面配置指南： https://github.com/LEOYoon-Tsaw/Rime_collections/blob/master/鼠鬚管介面配置指南.md
+# 鼠须管作者写的图形化的皮肤设计器： https://github.com/LEOYoon-Tsaw/Squirrel-Designer
+
+# Squirrel 部分命令行选项：
+# squirrel="/Library/Input Methods/Squirrel.app/Contents/MacOS/Squirrel"
+# --quit：退出所有 Squirrel 进程
+# --reload：重新部署
+# --sync：触发同步用户数据
+# --build：构建
+# --help：帮助输出帮助文本
+
+
+# 要比共享目录的同名文件的 config_version 大才可以生效
+config_version: '2026-07-27'  # 对应的鼠须管版本: 1.1.2
+
+
+keyboard_layout: last                 # 始终使用上次使用的键盘布局
+chord_duration: 0.1                   # 并击输入 0.1s
+show_notifications_when: appropriate  # 只在有错误时显示通知
+
+
+# 配置每个 APP 默认的输入法方案
+app_options:
+  com.microsoft.VSCode:
+    ascii_mode: true          # VSCode 使用英文
+  com.github.wez.wezterm:
+    ascii_mode: true          # WezTerm 使用英文
+    no_inline: true           # 不使用行内编辑防止乱飘
+  com.tencent.xinWeChat:
+    ascii_mode: false         # 微信使用中文
+  com.google.android.studio:
+    ascii_mode: true          # Android Studio 使用英文
+  com.valvesoftware.steam:
+    ascii_mode: true          # Steam 使用英文
+  org.keepassxc.keepassxc:
+    ascii_mode: true          # Keepass 使用英文
+
+
+style:
+  color_scheme: apathy            # 亮色采用 apathy 预设
+  color_scheme_dark: dark_temple  # 暗色采用 dark_temple 预设
+
+  # 预设选项。如果皮肤没写，则使用这些属性；如果皮肤写了，使用皮肤的。
+
+  # 候选框与文字的排列方式
+  candidate_list_layout: linear   # stacked | linear，皮肤水平排列
+  text_orientation: horizontal    # horizontal | vertical，文字水平显示
+  # 拼音或词句是否显示在键入位置
+  inline_preedit: true            # 键入码显示到键入位置
+  inline_candidate: false         # 中词不显示到键入位置
+
+  memorize_size: true             # 候选窗口吸附到屏幕边缘
+  mutual_exclusive: false         # 半透明颜色不进行叠加计算
+  translucency: false             # 不使用磨砂背景
+  show_paging: false              # 不显示上下翻页可用的小箭头提示
+  corner_radius: 7                # 外边框 圆角半径
+  hilited_corner_radius: 0        # 选中框 圆角半径
+  border_height: -2               # 外边框 高
+  border_width: -2                # 外边框 宽
+  line_spacing: 5                 # stacked竖向布局的行间距间距
+  spacing: 8                      # 非linear行内模式下，预编辑文本与候选框之间的间距
+  shadow_size: 0                  # 阴影大小
+  # surrounding_extra_expansion: 0  # 控制未高亮候选项背景相对于高亮项的大小，负值缩小，正值放大
+
+  # 候选项格式化
+  # %@ 和 %c 在鼠须管 1.0 弃用，%@ 等同于 "[candidate] [comment]"，%c 于等同 "[label]"
+  candidate_format: '[label]. [candidate] [comment]'
+
+  #base_offset: 0                 # 字基高
+  font_face: 'JBWenKaiMonoNFM' # 字体
+  font_point: 16
+  #label_font_face: 'JBWenKaiMonoNFM'
+  #label_font_point: 12
+  #comment_font_face: 'JBWenKaiMonoNFM'
+  #comment_font_point: 16
+
+
+# 皮肤列表
+preset_color_schemes:
+  apathy:
+    name: 冷漠／Apathy
+    author: LIANG Hai
+    back_color: 0xFFFFFF
+    text_color: 0x424242
+    candidate_text_color: 0x000000
+    hilited_candidate_text_color: 0xEE6E00
+    hilited_candidate_back_color: 0xFFF0E4
+    comment_text_color: 0x999999
+
+  dark_temple:
+    name: 暗堂／Dark Temple
+    author: 佛振 <chen.sst@gmail.com>, based on ir_black
+    text_color: 0x92f6da
+    back_color: 0x222222
+    candidate_text_color: 0xd8e3e6
+    hilited_text_color: 0xffcf9a
+    hilited_back_color: 0x222222
+    hilited_candidate_text_color: 0x92f6da
+    hilited_candidate_back_color: 0x10000000
+    comment_text_color: 0x606cff

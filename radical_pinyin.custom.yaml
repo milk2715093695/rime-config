@@ -1,0 +1,6 @@
+patch:
+  # 从全拼拼写规则切换到小鹤双拼拼写规则
+  # radical_pinyin.schema.yaml 默认 __include: algebra_rime_ice (全拼)
+  # 改为此文件的 algebra_double_pinyin_flypy 锚点
+  speller/algebra:
+    __include: radical_pinyin.schema.yaml:/algebra_double_pinyin_flypy
