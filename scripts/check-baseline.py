@@ -32,6 +32,7 @@ def git(*args: str) -> subprocess.CompletedProcess[bytes]:
 
 
 def normalize(path: str, data: bytes) -> bytes:
+    data = data.replace(b"\r\n", b"\n")
     if path == "default.yaml":
         return b"".join(line for line in data.splitlines(keepends=True) if not line.startswith(b"config_version:"))
     return data
