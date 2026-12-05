@@ -1,12 +1,12 @@
 # trime.custom.yaml — 字体配置
-# 合并字体来自 milk2715093695/font-merge（OFL），文件放在 rime/fonts/ 下
+# 合并字体来自 milk2715093695/font-merge（OFL），比例 SemiBold，文件放在 rime/fonts/ 下
 
 patch:
-  "style/latin_font": JBWenKaiMonoNFM-Medium.ttf
+  "style/latin_font": JBWenKaiNF-SemiBold.ttf
   "style/candidate_font":
-    - JBWenKaiMonoNFM-Medium.ttf
+    - JBWenKaiNF-SemiBold.ttf
   "style/comment_font":
-    - JBWenKaiMonoNFM-Medium.ttf
-  "style/hanb_font": JBWenKaiMonoNFM-Medium.ttf
-  "style/text_font": JBWenKaiMonoNFM-Medium.ttf
-  "style/preview_font": JBWenKaiMonoNFM-Medium.ttf
+    - JBWenKaiNF-SemiBold.ttf
+  "style/hanb_font": JBWenKaiNF-SemiBold.ttf
+  "style/text_font": JBWenKaiNF-SemiBold.ttf
+  "style/preview_font": JBWenKaiNF-SemiBold.ttf

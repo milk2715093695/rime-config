@@ -20,7 +20,7 @@ sh scripts/render.sh <私有层目录> <目标目录>
 
 macOS 再把 `~/Library/Rime` 指向目标目录；Windows 用 `%APPDATA%\Rime`，Trime 用 `files/rime`。
 
-私有层按仓库路径镜像：`cn_dicts/chars/custom.dict.yaml`、`cn_dicts/words/custom/`、`en_dicts/custom/`、`phrases/`、`lua/cold_word_drop/*_words.lua`、`zh-moqi.gram`（按 `upstream.lock` 下载并核对 sha256）。Trime 的字体放私有层 `fonts/`。
+私有层按仓库路径镜像：`cn_dicts/chars/custom.dict.yaml`、`cn_dicts/words/custom/`、`en_dicts/custom/`、`phrases/`、`lua/cold_word_drop/*_words.lua`、`zh-moqi.gram`（按 `upstream.lock` 下载并核对 sha256）。macOS/Windows 由 dotfiles 的字体单元安装 `JBWenKaiNF-SemiBold.ttf`；Trime 的字体放私有层 `fonts/`（同一文件）。
 
 ## 目录
 

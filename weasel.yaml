@@ -19,7 +19,7 @@ style:
 
   candidate_format: '[label]. [candidate] [comment]'
 
-  font_face: 'JBWenKaiMonoNFM'
+  font_face: 'JBWenKaiNerdFont'
   font_point: 16
 
 preset_color_schemes:
